@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Detalle de Seccion - Bitacora Autonoma</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main>
+    <section id="detailLoginPage" class="login-page hidden">
+      <div class="login-visual">
+        <p class="eyebrow">Visualizacion</p>
+        <h2>Ingresa para ver el detalle completo de la seccion.</h2>
+        <div class="feature-strip">
+          <span>Resumen</span>
+          <span>Imagen</span>
+          <span>Evidencias</span>
+        </div>
+      </div>
+
+      <div class="login-panel" aria-label="Inicio de sesion detalle">
+        <div class="login-card-head">
+          <img class="login-logo" src="logo-autonoma-oficial.png" alt="Logo de la Universidad Autonoma">
+          <p class="eyebrow">Acceso de lectura</p>
+          <h1>Ingreso a seccion</h1>
+        </div>
+
+        <form id="detailLoginForm" class="login-form">
+          <label for="detailUsername">Usuario</label>
+          <input id="detailUsername" type="text" placeholder="Ingresa tu usuario" autocomplete="username" required>
+
+          <label for="detailPassword">Contrasena</label>
+          <input id="detailPassword" type="password" placeholder="Ingresa tu contrasena" autocomplete="current-password" required>
+
+          <p id="detailMessage" class="message" aria-live="polite"></p>
+          <button type="submit">Ingresar</button>
+        </form>
+      </div>
+    </section>
+
+    <section id="detailPage" class="section-detail-page hidden">
+      <header class="app-header">
+        <div class="brand app-brand">
+          <img class="brand-logo" src="logo-autonoma-oficial.png" alt="Logo de la Universidad Autonoma">
+          <div>
+            <p class="eyebrow">Vista detallada</p>
+            <h1 id="detailHeaderTitle">Seccion</h1>
+          </div>
+        </div>
+        <nav class="top-actions">
+          <a class="ghost-link" href="viewer.html">Volver</a>
+          <a class="ghost-link" href="index.html">Inicio</a>
+        </nav>
+      </header>
+
+      <section class="detail-hero">
+        <div>
+          <span id="detailBadge" class="pill">Seccion</span>
+          <h2 id="detailTitle">Seccion</h2>
+          <p id="detailIntro">Contenido pendiente de publicar.</p>
+        </div>
+        <div id="detailImage" class="detail-image empty">Sin imagen publicada</div>
+      </section>
+
+      <section class="detail-grid">
+        <article class="detail-panel highlight">
+          <span class="detail-number">01</span>
+          <h3>Resultados de aprendizaje</h3>
+          <p id="detailLearning">Pendiente de publicar.</p>
+        </article>
+
+        <article class="detail-panel">
+          <span class="detail-number">02</span>
+          <h3>Resumen</h3>
+          <p id="detailSummary">Pendiente de publicar.</p>
+        </article>
+
+        <article class="detail-panel wide">
+          <span class="detail-number">03</span>
+          <h3>Desarrollo detallado</h3>
+          <p id="detailBody">Pendiente de publicar.</p>
+        </article>
+
+        <article class="detail-panel">
+          <span class="detail-number">04</span>
+          <h3>Evidencias o actividades</h3>
+          <p id="detailEvidence">Pendiente de publicar.</p>
+        </article>
+
+        <article class="detail-panel">
+          <span class="detail-number">05</span>
+          <h3>Recurso de apoyo</h3>
+          <p id="detailResource">Pendiente de publicar.</p>
+        </article>
+
+        <article class="detail-panel wide video-panel">
+          <span class="detail-number">06</span>
+          <h3>Video de YouTube</h3>
+          <div id="detailVideo" class="youtube-empty">Pendiente de publicar.</div>
+        </article>
+      </section>
+    </section>
+  </main>
+
+  <script src="ui-sound.js"></script>
+  <script type="module" src="section.js"></script>
+</body>
+</html>
